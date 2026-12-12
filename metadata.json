@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Rush Extreme",
+  "description": "High-speed 3D arcade racing game with realistic multi-lane tracks, dynamic road obstacles, solo and multiplayer modes, garage customization, and responsive desktop and mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
